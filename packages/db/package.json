@@ -1,0 +1,22 @@
+{
+  "name": "@mockkit/db",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.30.8",
+    "postgres": "^3.4.4"
+  },
+  "devDependencies": {
+    "@mockkit/config": "workspace:*",
+    "drizzle-kit": "^0.21.2",
+    "typescript": "^5.3.3"
+  }
+}
